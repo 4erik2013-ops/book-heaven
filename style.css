@@ -1,0 +1,113 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Roboto', sans-serif;
+  font-size: 18px;
+  line-height: 1.6;
+  color: #666;
+  background-color: #fff;
+}
+
+h1, h2, h3 { font-family: 'Lora', serif; }
+img { max-width: 100%; display: block; }
+ul { list-style: none; }
+
+.visually-hidden {
+  position: absolute; width: 1px; height: 1px;
+  overflow: hidden; clip: rect(0 0 0 0);
+}
+
+/* ---------- Головна секція ---------- */
+.section-main {
+  min-height: 100vh;
+  display: flex; flex-direction: column;
+  align-items: center; justify-content: center;
+  text-align: center;
+  padding: 40px 20px;
+  color: #fff;
+  background: linear-gradient(rgba(85,107,47,.92), rgba(85,107,47,.92)), #556b2f;
+}
+.section-main-logo { width: 140px; margin-bottom: 24px; }
+.section-main-title { font-size: clamp(40px, 8vw, 72px); font-weight: 700; margin-bottom: 12px; }
+.section-main-subtitle { font-size: clamp(20px, 3vw, 28px); font-weight: 500; margin-bottom: 36px; }
+.section-main-button {
+  display: inline-block;
+  padding: 14px 36px;
+  background-color: #8fbc8f;
+  color: #fff;
+  font-weight: 500;
+  text-decoration: none;
+  border-radius: 4px;
+  transition: background-color .2s;
+}
+.section-main-button:hover { background-color: #fff; color: #556b2f; }
+
+/* ---------- Про бібліотеку ---------- */
+.second-section {
+  max-width: 1100px; margin: 0 auto;
+  padding: 90px 20px;
+  display: flex; align-items: center; gap: 50px;
+}
+.second-section-text { flex: 1; }
+.second-section-title, .third-section-title {
+  font-size: 36px; color: #556b2f; margin-bottom: 20px;
+}
+.second-section-text p + p { margin-top: 16px; }
+.second-section-image { flex: 1; border-radius: 8px; }
+
+/* ---------- Рекомендовані книги ---------- */
+.third-section {
+  background-color: #f1f5ec;
+  padding: 80px 20px;
+  text-align: center;
+}
+.books {
+  max-width: 1100px; margin: 40px auto 0;
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 30px;
+}
+.book-cover {
+  aspect-ratio: 2 / 3;
+  display: flex; align-items: center; justify-content: center;
+  padding: 20px;
+  font-family: 'Lora', serif; font-size: 22px; font-weight: 700;
+  color: #fff;
+  border-radius: 2px 8px 8px 2px;
+  box-shadow: inset 8px 0 0 rgba(0,0,0,.15), 0 4px 10px rgba(0,0,0,.15);
+  margin-bottom: 16px;
+}
+.cover-1 { background-color: #556b2f; }
+.cover-2 { background-color: #a0522d; }
+.cover-3 { background-color: #4f7f6a; }
+.cover-4 { background-color: #8a6d2f; }
+.book-title { font-size: 20px; color: #556b2f; }
+.book-author { font-size: 16px; }
+
+/* ---------- Футер ---------- */
+.footer {
+  background-color: #556b2f;
+  color: #fff;
+  padding: 70px 20px;
+  display: flex; flex-wrap: wrap; justify-content: center; gap: 60px;
+}
+.footer-subscribe, .footer-contacts { flex: 1 1 320px; max-width: 480px; font-style: normal; }
+.footer-title { font-size: 28px; margin-bottom: 14px; }
+.footer a { color: #fff; }
+.subscribe-form { display: flex; gap: 10px; margin-top: 20px; flex-wrap: wrap; }
+.subscribe-form input {
+  flex: 1 1 200px; padding: 12px 14px;
+  border: 2px solid #8fbc8f; border-radius: 4px;
+  font: inherit; font-size: 16px;
+}
+.subscribe-form button {
+  padding: 12px 24px; border: none; border-radius: 4px;
+  background-color: #8fbc8f; color: #fff;
+  font: inherit; font-weight: 500; cursor: pointer;
+}
+.subscribe-form button:hover { background-color: #fff; color: #556b2f; }
+
+a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+
+/* ---------- Адаптивність ---------- */
+@media (max-width: 768px) {
+  .second-section { flex-direction: column; padding: 60px 20px; }
+}

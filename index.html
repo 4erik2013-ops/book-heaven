@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Книжковий Рай</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="section-main">
+    <img class="section-main-logo" src="img/logo.svg" alt="Логотип бібліотеки — розкрита книга">
+    <h1 class="section-main-title">Книжковий Рай</h1>
+    <h2 class="section-main-subtitle">Відкрий для себе наступну чудову книгу</h2>
+    <a class="section-main-button" href="#about">Дізнатися більше</a>
+  </main>
+
+  <section class="second-section" id="about">
+    <div class="second-section-text">
+      <h2 class="second-section-title">Про бібліотеку</h2>
+      <p>«Книжковий Рай» — тиха бібліотека для тих, хто любить читати. Тут є класична й сучасна проза, поезія, наукова та навчальна література для школярів і студентів.</p>
+      <p>Бібліотеку заснувала Олена Коваленко — вчителька літератури, яка понад двадцять років збирала власну колекцію. Сьогодні в бібліотеці понад десять тисяч книг, затишна читальна зала та безкоштовний чай для відвідувачів.</p>
+    </div>
+    <img class="second-section-image" src="img/library.svg" alt="Книжкові полиці бібліотеки">
+  </section>
+
+  <section class="third-section">
+    <h2 class="third-section-title">Рекомендовані книги</h2>
+    <ul class="books">
+      <li class="book">
+        <div class="book-cover cover-1">Кобзар</div>
+        <h3 class="book-title">Кобзар</h3>
+        <p class="book-author">Тарас Шевченко</p>
+      </li>
+      <li class="book">
+        <div class="book-cover cover-2">Тіні забутих предків</div>
+        <h3 class="book-title">Тіні забутих предків</h3>
+        <p class="book-author">Михайло Коцюбинський</p>
+      </li>
+      <li class="book">
+        <div class="book-cover cover-3">Лісова пісня</div>
+        <h3 class="book-title">Лісова пісня</h3>
+        <p class="book-author">Леся Українка</p>
+      </li>
+      <li class="book">
+        <div class="book-cover cover-4">Intermezzo</div>
+        <h3 class="book-title">Intermezzo</h3>
+        <p class="book-author">Михайло Коцюбинський</p>
+      </li>
+    </ul>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-subscribe">
+      <h2 class="footer-title">Новини бібліотеки</h2>
+      <p>Підпишіться, щоб першими дізнаватися про нові надходження та події.</p>
+      <form class="subscribe-form" action="#" method="post">
+        <label class="visually-hidden" for="email">Електронна пошта</label>
+        <input type="email" id="email" name="email" placeholder="Ваша електронна пошта" required>
+        <button type="submit">Підписатися</button>
+      </form>
+    </div>
+    <address class="footer-contacts">
+      <h2 class="footer-title">Контакти</h2>
+      <p>м. Київ, вул. Книжкова, 7</p>
+      <p><a href="tel:+380441234567">+38 (044) 123-45-67</a></p>
+      <p><a href="mailto:info@book-heaven.ua">info@book-heaven.ua</a></p>
+      <p>Пн–Сб: 10:00–19:00</p>
+    </address>
+  </footer>
+
+</body>
+</html>
